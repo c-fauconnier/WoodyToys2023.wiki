@@ -33,4 +33,5 @@ Dans le docker compose, il y aurait quatre sous-réseaux (comme dans le schéma 
 - la database
 - les users (vlan)
 
-Il est important de noter que les réseaux internes ne devront pas exposer leurs ports, ceux-ci seront accessibles par Docker mais pas par les machines extérieures à son réseau. Les services dans la DMZ par contre devront exposer leurs ports pour communiquer avec l'extérieur.
+Il est important de noter que les services des réseaux internes ne devront pas exposer leurs ports, ceux-ci seront accessibles par Docker mais pas par les machines extérieures à son réseau. Les services dans la DMZ par contre devront exposer leurs ports pour communiquer avec l'extérieur.  
+Notre réseau vlan composé de deux clients servira à tester la connectivité entre les différents services et à vérifier l'accès aux mails etc...
