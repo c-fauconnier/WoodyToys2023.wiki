@@ -1,5 +1,5 @@
 # Schémas
-- [Schémas réseaux](https://github.com/Altiimax/WoodyToys2023/wiki/Sch%C3%A9mas)
+- [Schémas réseaux](https://github.com/c-fauconnier/WoodyToys2023/wiki/Sch%C3%A9mas-r%C3%A9seaux)
 # Analyses
 - [Analyse DNS](https://github.com/Altiimax/WoodyToys2023/wiki/Analyse-service-DNS)
 - [Analyse MAIL](https://github.com/Altiimax/WoodyToys2023/wiki/Analyse-service-Mail)
