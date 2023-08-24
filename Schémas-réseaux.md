@@ -1,5 +1,6 @@
 # Schéma de l'entreprise
-![Copie de Schéma Admin Réseaux II - Entreprise (2)](https://github.com/c-fauconnier/WoodyToys2023/assets/64019350/24625047-8840-4d01-a92b-0ccd3acc5a23)
+![Schéma Admin Réseaux II - Entreprise (1)](https://github.com/c-fauconnier/WoodyToys2023/assets/64019350/34532581-d107-41d2-9b29-943eaf53b8d3)
+
 
 ## Commentaires
 Notre réseau Woodytoys occupe le pool d'adresses 192.168.0.0 avec un masque 255.255.0.0, ce qui lui octroie une grande liberté lors de la répartition des services.  
@@ -21,6 +22,15 @@ Seuls l'erp interne et le web public y auront accès.
 
 Enfin, les vlans représenteront les sous-réseaux pour les utilisateurs de l'entreprise qui emploieront les services internes et/ou publics.
 
-# Schéma des containers Docker
+# Schéma de l'infrastructure Docker
+![Schéma Admin Réseaux II - Prototype (2)](https://github.com/c-fauconnier/WoodyToys2023/assets/64019350/820816bf-84f2-42f0-bb7c-9286365699dc)
 
 ## Commentaires
+L'infrastructure Docker représentera l'entreprise Woodytoys si celle-ci venait à tourner intégralement sur une machine avec un fichier docker compose ainsi que plusieurs containers.  
+Dans le docker compose, il y aurait quatre sous-réseaux (comme dans le schéma présenté précedemment):
+- la DMZ
+- la trusted zone
+- la database
+- les users (vlan)
+
+Il est important de noter que les réseaux internes ne devront pas exposer leurs ports, ceux-ci seront accessibles par Docker mais pas par les machines extérieures à son réseau. Les services dans la DMZ par contre devront exposer leurs ports pour communiquer avec l'extérieur.
