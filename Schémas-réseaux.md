@@ -1,5 +1,5 @@
 # Schéma de l'entreprise
-![Schéma Admin Réseaux II - Entreprise (1)](https://github.com/c-fauconnier/WoodyToys2023/assets/64019350/34532581-d107-41d2-9b29-943eaf53b8d3)
+![Schéma Admin Réseaux II - Entreprise (2)](https://github.com/c-fauconnier/WoodyToys2023/assets/64019350/e84ae441-01c4-49e8-ae33-502f142605dc)
 
 
 ## Commentaires
